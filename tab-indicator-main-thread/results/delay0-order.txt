@@ -1,0 +1,10 @@
+   -0.8ms  Compositor       RequestMainThreadFrame
+    0.0ms  CrRendererMain   EventDispatch click (2.4ms)
+    2.7ms  CrRendererMain   BeginMainThreadFrame
+    3.7ms  CrRendererMain   Commit (0.2ms)
+    3.8ms  Compositor       Commit
+    3.9ms  CrRendererMain   TimerFire (0.1ms)
+    4.3ms  Compositor       ActivateLayerTree
+    4.5ms  Compositor       DrawFrame
+    7.0ms  Compositor       BeginFrame
+    7.3ms  Compositor       RequestMainThreadFrame

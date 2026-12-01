@@ -1,0 +1,9 @@
+{"probe":"없음","browser":"156.0.8078.4","layers":7,"indicator":null,"bar":[["OverflowScrolling"],["Overlap"]]}
+{"probe":"indicator will-change: width, left","browser":"156.0.8078.4","layers":8,"indicator":["WillChangeOther"],"bar":[["OverflowScrolling"],["Overlap"]]}
+{"probe":"indicator will-change: width","browser":"156.0.8078.4","layers":7,"indicator":null,"bar":[["OverflowScrolling"],["Overlap"]]}
+{"probe":"indicator will-change: left","browser":"156.0.8078.4","layers":8,"indicator":["WillChangeOther"],"bar":[["OverflowScrolling"],["Overlap"]]}
+{"probe":"indicator will-change: transform","browser":"156.0.8078.4","layers":8,"indicator":["WillChangeTransform"],"bar":[["OverflowScrolling"],["Overlap"]]}
+{"probe":"indicator transform: translate3d(0, 0, 0)","browser":"156.0.8078.4","layers":8,"indicator":[],"bar":[["OverflowScrolling"],["Overlap"]]}
+{"probe":"indicator transform: translateX(0)","browser":"156.0.8078.4","layers":7,"indicator":null,"bar":[["OverflowScrolling"],["Overlap"]]}
+{"probe":"transform at rest","browser":"156.0.8078.4","layers":7,"indicator":null,"bar":[]}
+{"probe":"transform-will-change at rest","browser":"156.0.8078.4","layers":8,"indicator":["WillChangeTransform"],"bar":[]}
