@@ -1,0 +1,6 @@
+node:20-slim           v20.20.2 openssl 3.0.19 -> X25519
+node:22-slim           v22.23.5 openssl 3.5.9 -> undefined
+node:24-slim           v24.23.0 openssl 3.5.9 -> X25519MLKEM768
+lambda/nodejs:20       v20.20.2 openssl 3.2.6 -> X25519
+lambda/nodejs:22       v22.23.5 openssl 3.5.9 -> undefined
+lambda/nodejs:24       v24.23.0 openssl 3.5.9 -> X25519MLKEM768

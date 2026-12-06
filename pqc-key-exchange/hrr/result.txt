@@ -1,0 +1,2 @@
+A_hybrid_first X25519MLKEM768:X25519 tcp_median=11.1ms tls_median=18.0ms key=X25519MLKEM768
+B_x25519_first X25519:X25519MLKEM768 tcp_median=9.9ms tls_median=31.3ms key=X25519MLKEM768

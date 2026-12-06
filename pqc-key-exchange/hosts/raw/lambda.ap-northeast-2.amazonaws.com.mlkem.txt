@@ -1,0 +1,7 @@
+Connecting to 54.180.110.82
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.2
+Ciphersuite: AES128-GCM-SHA256
+Peer certificate: CN=lambda.ap-northeast-2.amazonaws.com
+Verification: OK
+DONE

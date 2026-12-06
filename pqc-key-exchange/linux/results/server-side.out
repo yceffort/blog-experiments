@@ -1,0 +1,15 @@
+node:20-slim {"type":"ECDH","name":"X25519","size":253}
+node:22-slim {}
+node:24-slim {"type":"TLSGroup","name":"X25519MLKEM768"}
+lambda-nodejs20 {"type":"ECDH","name":"X25519","size":253}
+lambda-nodejs22 {}
+lambda-nodejs24 {"type":"TLSGroup","name":"X25519MLKEM768"}
+debian13-apt-nodejs {}
+--- nginx access.log ($server_port $ssl_protocol $ssl_curve UA)
+8441 TLSv1.3 X25519 "node:20-slim"
+8441 TLSv1.3 X25519MLKEM768 "node:22-slim"
+8441 TLSv1.3 X25519MLKEM768 "node:24-slim"
+8441 TLSv1.3 X25519 "lambda-nodejs20"
+8441 TLSv1.3 X25519MLKEM768 "lambda-nodejs22"
+8441 TLSv1.3 X25519MLKEM768 "lambda-nodejs24"
+8441 TLSv1.3 X25519MLKEM768 "debian13-apt-nodejs"

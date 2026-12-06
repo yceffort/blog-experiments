@@ -1,0 +1,198 @@
+Using default temp DH parameters
+ACCEPT
+Received TLS Record
+Header:
+  Version = TLS 1.0 (0x301)
+  Content Type = Handshake (22)
+  Length = 314
+    ClientHello, Length=310
+      client_version=0x303 (TLS 1.2)
+      Random:
+        gmt_unix_time=0xF75E3890
+        random_bytes (len=28): CDA9CACC3FB27A14E6D2CA94D4AFCD9C675416A6D69D7C03B2E466F4
+      session_id (len=32): 3D985125158F0FDE73849BCBEE0C5AA4015E6D4BB7914D337A8B1E41B16EDAB4
+      cipher_suites (len=98)
+        {0x13, 0x03} TLS_CHACHA20_POLY1305_SHA256
+        {0x13, 0x02} TLS_AES_256_GCM_SHA384
+        {0x13, 0x01} TLS_AES_128_GCM_SHA256
+        {0xCC, 0xA9} TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256
+        {0xCC, 0xA8} TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+        {0xCC, 0xAA} TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+        {0xC0, 0x30} TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+        {0xC0, 0x2C} TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384
+        {0xC0, 0x28} TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+        {0xC0, 0x24} TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384
+        {0xC0, 0x14} TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+        {0xC0, 0x0A} TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA
+        {0x00, 0x9F} TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+        {0x00, 0x6B} TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+        {0x00, 0x39} TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+        {0xFF, 0x85} LEGACY-GOST2012-GOST8912-GOST8912
+        {0x00, 0xC4} TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA256
+        {0x00, 0x88} TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA
+        {0x00, 0x81} TLS_GOSTR341001_WITH_28147_CNT_IMIT
+        {0x00, 0x9D} TLS_RSA_WITH_AES_256_GCM_SHA384
+        {0x00, 0x3D} TLS_RSA_WITH_AES_256_CBC_SHA256
+        {0x00, 0x35} TLS_RSA_WITH_AES_256_CBC_SHA
+        {0x00, 0xC0} TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256
+        {0x00, 0x84} TLS_RSA_WITH_CAMELLIA_256_CBC_SHA
+        {0xC0, 0x2F} TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+        {0xC0, 0x2B} TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
+        {0xC0, 0x27} TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+        {0xC0, 0x23} TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256
+        {0xC0, 0x13} TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+        {0xC0, 0x09} TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA
+        {0x00, 0x9E} TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+        {0x00, 0x67} TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+        {0x00, 0x33} TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+        {0x00, 0xBE} TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA256
+        {0x00, 0x45} TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA
+        {0x00, 0x9C} TLS_RSA_WITH_AES_128_GCM_SHA256
+        {0x00, 0x3C} TLS_RSA_WITH_AES_128_CBC_SHA256
+        {0x00, 0x2F} TLS_RSA_WITH_AES_128_CBC_SHA
+        {0x00, 0xBA} TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256
+        {0x00, 0x41} TLS_RSA_WITH_CAMELLIA_128_CBC_SHA
+        {0xC0, 0x11} TLS_ECDHE_RSA_WITH_RC4_128_SHA
+        {0xC0, 0x07} TLS_ECDHE_ECDSA_WITH_RC4_128_SHA
+        {0x00, 0x05} TLS_RSA_WITH_RC4_128_SHA
+        {0x00, 0x04} TLS_RSA_WITH_RC4_128_MD5
+        {0xC0, 0x12} TLS_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA
+        {0xC0, 0x08} TLS_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA
+        {0x00, 0x16} TLS_DHE_RSA_WITH_3DES_EDE_CBC_SHA
+        {0x00, 0x0A} TLS_RSA_WITH_3DES_EDE_CBC_SHA
+        {0x00, 0xFF} TLS_EMPTY_RENEGOTIATION_INFO_SCSV
+      compression_methods (len=1)
+        No Compression (0x00)
+      extensions, length = 139
+        extension_type=supported_versions(43), length=9
+          TLS 1.3 (772)
+          TLS 1.2 (771)
+          TLS 1.1 (770)
+          TLS 1.0 (769)
+        extension_type=key_share(51), length=38
+            NamedGroup: ecdh_x25519 (29)
+            key_exchange:  (len=32): 93A0C9F20FA4649CE314A0C0783C5742942D18ACC11DE45B7B92E7199DE39A6F
+        extension_type=server_name(0), length=14
+          0000 - 00 0c 00 00 09 6c 6f 63-61 6c 68 6f 73 74      .....localhost
+        extension_type=ec_point_formats(11), length=2
+          uncompressed (0)
+        extension_type=supported_groups(10), length=10
+          ecdh_x25519 (29)
+          secp256r1 (P-256) (23)
+          secp384r1 (P-384) (24)
+          secp521r1 (P-521) (25)
+        extension_type=signature_algorithms(13), length=24
+          rsa_pss_rsae_sha512 (0x0806)
+          rsa_pkcs1_sha512 (0x0601)
+          ecdsa_secp521r1_sha512 (0x0603)
+          rsa_pss_rsae_sha384 (0x0805)
+          rsa_pkcs1_sha384 (0x0501)
+          ecdsa_secp384r1_sha384 (0x0503)
+          rsa_pss_rsae_sha256 (0x0804)
+          rsa_pkcs1_sha256 (0x0401)
+          ecdsa_secp256r1_sha256 (0x0403)
+          rsa_pkcs1_sha1 (0x0201)
+          ecdsa_sha1 (0x0203)
+        extension_type=application_layer_protocol_negotiation(16), length=14
+          h2
+          http/1.1
+
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = Handshake (22)
+  Length = 122
+    ServerHello, Length=118
+      server_version=0x303 (TLS 1.2)
+      Random:
+        gmt_unix_time=0xD0E8667A
+        random_bytes (len=28): D2D255F0906CAC8205F8607319B977172CDF525CB3B71F2FFF128F86
+      session_id (len=32): 3D985125158F0FDE73849BCBEE0C5AA4015E6D4BB7914D337A8B1E41B16EDAB4
+      cipher_suite {0x13, 0x03} TLS_CHACHA20_POLY1305_SHA256
+      compression_method: No Compression (0x00)
+      extensions, length = 46
+        extension_type=supported_versions(43), length=2
+            TLS 1.3 (772)
+        extension_type=key_share(51), length=36
+            NamedGroup: ecdh_x25519 (29)
+            key_exchange:  (len=32): B1FE20EC7B627D1059CAF4537A05AB663B9D723EAB2D2DA2B7005EA9E2455229
+
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ChangeCipherSpec (20)
+  Length = 1
+    change_cipher_spec (1)
+
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 51
+  Inner Content Type = Handshake (22)
+    EncryptedExtensions, Length=30
+      extensions, length = 28
+        extension_type=supported_groups(10), length=24
+          X25519MLKEM768 (4588)
+          SecP256r1MLKEM768 (4587)
+          curveSM2MLKEM768 (4590)
+          ecdh_x25519 (29)
+          secp256r1 (P-256) (23)
+          ecdh_x448 (30)
+          secp384r1 (P-384) (24)
+          secp521r1 (P-521) (25)
+          curveSM2 (41)
+          ffdhe2048 (256)
+          ffdhe3072 (257)
+
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 404
+  Inner Content Type = Handshake (22)
+    Certificate, Length=383
+      context (len=0): 
+      certificate_list, length=379
+        ASN.1Cert, length=374
+------details-----
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            09:d9:04:6c:2e:1b:d4:4d:1a:ed:bd:45:78:12:b5:05:35:97:6b:fa
+        Signature Algorithm: ecdsa-with-SHA256
+        Issuer: CN = localhost
+        Validity
+            Not Before: Dec  6 05:19:59 2026 GMT
+            Not After : Dec  7 05:19:59 2026 GMT
+        Subject: CN = localhost
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit field, 128 bit security level)
+                pub:
+                    04:b1:45:8e:cc:55:33:db:39:3c:20:34:75:c0:ed:bb:
+                    2f:b2:f9:c8:7d:31:ae:56:81:33:eb:50:84:04:8b:6a:
+                    47:00:76:97:87:c7:f8:69:74:3a:7a:e5:46:36:26:e3:
+                    21:6f:aa:b7:0f:c5:d9:a0:de:f4:ce:8f:37:2c:48:43:
+                    9f
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Subject Key Identifier: 
+                61:5A:75:D1:3F:56:4A:59:70:F5:74:D6:69:15:B4:51:3E:0D:0D:D0
+            X509v3 Basic Constraints: critical
+                CA:TRUE
+            X509v3 Subject Alternative Name: 
+                DNS:localhost
+    Signature Algorithm: ecdsa-with-SHA256
+    Signature Value:
+        30:45:02:21:00:cc:44:15:4b:bc:b1:67:50:8a:bc:17:51:8c:91:2b:3f:81:3a:64:
+        00:24:6c:de:3f:e7:58:77:7a:41:7a:e8:44:02:20:3c:54:64:47:60:e6:eb:a6:9f:
+        2b:bd:53:ad:0b:6a:61:45:18:f0:2f:74:52:c0:ba:8d:99:35:e3:2d:b8:12:9d
+-----BEGIN CERTIFICATE-----
+MIIBcjCCARigAwIBAgIUCdkEbC4b1E0a7b1FeBK1BTWXa/owCgYIKoZIzj0EAwIw
+FDESMBAGA1UEAwwJbG9jYWxob3N0MB4XDTI2MTIwNjA1MTk1OVoXDTI2MTIwNzA1
+MTk1OVowFDESMBAGA1UEAwwJbG9jYWxob3N0MFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEsUWOzFUz2zk8IDR1wO27L7L5yH0xrlaBM+tQhASLakcAdpeHx/hpdDp6
+5UY2JuMhb6q3

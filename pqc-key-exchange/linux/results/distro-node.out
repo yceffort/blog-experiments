@@ -1,0 +1,4 @@
+debian:12      libssl3 candidate 3.0.22-1~deb12u2
+debian:13      v20.19.2 openssl 3.5.10 -> {} libssl.so.3 
+ubuntu:24.04   v18.19.1 openssl 3.0.13 -> {"type":"ECDH","name":"X25519","size":253} libssl.so.3 
+ubuntu:26.04   v22.22.1 openssl 3.5.5 -> {} libssl.so.3 

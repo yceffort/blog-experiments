@@ -1,0 +1,10 @@
+Connecting to 23.53.2.163
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: C=KR, ST=Seoul, L=Seoul, O=Coupang Corporation, CN=*.coupang.com
+Hash used: SHA256
+Signature type: rsa_pss_rsae_sha256
+Verification: OK
+Peer Temp Key: X25519, 253 bits
+DONE

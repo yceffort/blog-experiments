@@ -1,0 +1,9 @@
+    ClientHello, Length=1521
+            NamedGroup: X25519MLKEM768 (4588)
+            NamedGroup: ecdh_x25519 (29)
+    ServerHello, Length=84
+            NamedGroup: secp256r1 (P-256) (23)
+    ClientHello, Length=334
+            NamedGroup: secp256r1 (P-256) (23)
+    ServerHello, Length=151
+            NamedGroup: secp256r1 (P-256) (23)

@@ -1,0 +1,23 @@
+== distro libssl in base image (debian:12 base has none; see distro-node.sh)
+ubuntu:22.04     libssl3 3.0.2-0ubuntu1.30 
+ubuntu:24.04     libssl3  libssl3t64 3.0.13-0ubuntu3.16 
+ubuntu:26.04     libssl3  libssl3t64 3.5.5-1ubuntu3.7 
+debian:12        
+debian:13        libssl3  libssl3t64 3.5.9-1~deb13u1 
+amazonlinux:2023 openssl-libs-3.5.8-1.amzn2023.0.4.aarch64
+== distro nodejs package version (linked OpenSSL: see distro-node.sh)
+ubuntu:24.04     18.19.1+dfsg-6ubuntu5 
+ubuntu:26.04     22.22.1+dfsg+~cs22.19.15-1ubuntu1 
+debian:13        20.19.2+dfsg-1+deb13u3 
+== official node images: bundled OpenSSL
+node:20-slim     v20.20.2 openssl 3.0.19
+node:22-slim     v22.23.5 openssl 3.5.9
+node:24-slim     v24.23.0 openssl 3.5.9
+node:24-alpine   v24.22.3 openssl 3.5.9
+== AWS Lambda Node.js base images
+lambda/nodejs:20 v20.20.2 openssl 3.2.6
+lambda/nodejs:22 v22.23.5 openssl 3.5.9
+lambda/nodejs:24 v24.23.0 openssl 3.5.9
+== official nginx images
+nginx:stable     nginx version: nginx/1.30.8 OpenSSL 3.5.7 OpenSSL 3.5.9  
+nginx:alpine     nginx version: nginx/1.31.10 OpenSSL 3.5.9  
