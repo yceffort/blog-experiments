@@ -14,7 +14,7 @@ TLS 1.3에서 하이브리드 키 교환 X25519MLKEM768이 실제로 협상되�
 | ------------ | ---------------------------------------------------------------------------------------------------------------------------- |
 | `hosts`      | `probe.sh`로 호스트마다 세 가지 그룹 설정으로 접속하고 `parse.sh`로 협상 결과를 뽑는다. 결과는 `results.md`, 원문은 `raw/` |
 | `clients`    | 로컬 `openssl s_server -trace`로 클라이언트별 ClientHello(지원 그룹, 키 공유, 크기)를 기록한다                               |
-| `hrr`        | `hrr.mjs`로 HelloRetryRequest가 있을 때와 없을 때의 TLS 핸드셰이크 시간을 Node.js에서 잰다(yceffort.kr, 20회 중앙값)          |
+| `hrr`        | `hrr.mjs`로 HelloRetryRequest가 있을 때와 없을 때의 TLS 핸드셰이크 시간을 Node.js에서 잰다(yceffort.kr, 두 조건을 번갈아 20회씩, 중앙값)          |
 | `nginx`      | 그룹 설정만 다른 서버 블록(설정 없음, P-256만, 콜론 목록, `/` 목록)에 클라이언트를 붙여 `$ssl_curve`를 모은다(`run.sh`). `preference.sh`는 X25519 키만 보내는 클라이언트로 설정별 선택과 HelloRetryRequest를 비교한다 |
 | `middlebox`  | ClientHello를 1460바이트씩 나눠 전달하는 구간과 첫 읽기만 보고 SNI를 찾는 프록시로 중간 장비 고장을 재현한다                  |
 | `linux`      | 배포판, Node.js 공식 이미지, AWS Lambda Node.js 이미지, nginx 공식 이미지의 OpenSSL 버전과 실제 협상 결과를 Docker로 확인한다 |
@@ -44,7 +44,7 @@ node hrr/hrr.mjs yceffort.kr 20
 
 - 하이브리드로 연결된 사이트 호스트는 모두 CDN이나 대형 플랫폼 앞단(Vercel, nfront, CloudFront, Akamai, Google, Cloudflare)이었다. 증권사 A는 CloudFront 뒤 호스트만 하이브리드였고 nginx가 받는 거래, 인증, 알림 API는 P-256만 허용했다.
 - AWS 서울 리전 API는 KMS, Secrets Manager, ACM, S3, DynamoDB, STS, SQS, Cognito가 하이브리드, Lambda API만 X25519였다.
-- Chrome 160, Node.js 24, Python 3.15, Apple 네트워크 스택(`nscurl`)은 GREASE를 빼면 X25519MLKEM768과 X25519 키를 보낸다. P-256 키는 보내지 않으므로 P-256만 허용하는 서버는 새 연결마다 HelloRetryRequest를 보낸다(`nginx/results/p256-hrr-trace.txt`, `hosts/securities-a-trading-api-hrr.txt`). 재요청은 yceffort.kr에서 TLS 핸드셰이크 중앙값을 18.0ms에서 31.3ms로 늘렸다(`hrr/result.txt`).
+- Chrome 160, Node.js 24, Python 3.15, Apple 네트워크 스택(`nscurl`)은 GREASE를 빼면 X25519MLKEM768과 X25519 키를 보낸다. P-256 키는 보내지 않으므로 P-256만 허용하는 서버는 새 연결마다 HelloRetryRequest를 보낸다(`nginx/results/p256-hrr-trace.txt`, `hosts/securities-a-trading-api-hrr.txt`). 재요청은 yceffort.kr에서 TLS 핸드셰이크 중앙값을 18.2ms에서 33.7ms로 늘렸다(`hrr/result.txt`).
 - `ssl_ecdh_curve X25519MLKEM768:X25519:prime256v1`(콜론)은 하이브리드와 X25519를 같은 묶음에 넣어서, X25519 키만 보내는 클라이언트에게 X25519를 골랐다. 설정 없음(`auto`)과 `X25519MLKEM768/X25519:prime256v1`(`/`)은 HelloRetryRequest로 하이브리드를 요구했다(`nginx/results/preference.txt`). 두 키를 모두 보내는 클라이언트에서는 셋 다 하이브리드였다.
 - `hosts/probe.sh`의 두 번째, 세 번째 설정은 TLS 1.2를 막지 않아서, TLS 1.2 서버와 Lambda API 엔드포인트는 TLS 1.2로 내려가 접속에 성공했다. 하이브리드 지원을 판정할 때는 `-tls1_3`을 붙이거나 결과의 `Protocol version`을 먼저 봐야 한다.
 - Ubuntu 22.04, 24.04와 Debian 12는 OpenSSL 3.0이라 배포판 nginx로는 하이브리드를 쓸 수 없다. Ubuntu 26.04, Debian 13, Amazon Linux 2023, nginx 공식 이미지는 OpenSSL 3.5다.
