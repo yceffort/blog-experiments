@@ -56,4 +56,6 @@ cognito-idp.ap-northeast-2.amazonaws.com   TLSv1.3/X25519MLKEM768   TLSv1.3/X255
 
 `mlkem_only`에서 TLS 1.2 서버가 DH나 정적 RSA 키 교환으로 내려간 것은 `-groups`에 타원 곡선이 하나도 남지 않은 이 설정의 부작용이다. 브라우저 접속과는 관계없다.
 
-`securities-a-trading-api-hrr.txt`는 증권사 A 거래 API에 `openssl s_client -trace`로 한 번 접속한 기록에서 메시지 길이와 그룹 줄만 남긴 것이다. OpenSSL은 HelloRetryRequest를 `ServerHello`로 표시한다. 84바이트짜리 `ServerHello`가 P-256을 요구하는 재요청이고, 그 뒤에 P-256 키를 담은 두 번째 ClientHello가 온다.
+`mlkem_only`, `x25519_first`는 TLS 1.2를 막지 않는다. TLS 1.2로 내려가 성공한 결과(`TLSv1.2/...`)는 하이브리드 지원으로 읽지 않는다. Lambda API 엔드포인트의 `mlkem_only`도 TLS 1.2 정적 RSA 키 교환으로 성공했다.
+
+`securities-a-trading-api-hrr.txt`는 증권사 A 거래 API에 `openssl s_client -trace`로 한 번 접속한 기록에서 메시지 길이, 그룹 줄, HelloRetryRequest 판별 줄만 남긴 것이다. OpenSSL은 HelloRetryRequest를 `ServerHello`로 표시한다. HelloRetryRequest는 Random을 RFC 8446 4.1.3절의 고정값으로 채우며, OpenSSL trace에서는 `gmt_unix_time=0xCF21AD74`로 시작한다. 첫 `ServerHello`가 이 값이고 P-256을 요구하며, 그 뒤에 P-256 키를 담은 두 번째 ClientHello가 온다.

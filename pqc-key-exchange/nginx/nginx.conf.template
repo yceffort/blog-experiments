@@ -21,4 +21,6 @@ http {
   server { listen 8442 ssl; ssl_ecdh_curve prime256v1; location / { return 200 "p256\n"; } }
   # 3) 하이브리드 우선, 고전 그룹 유지
   server { listen 8443 ssl; ssl_ecdh_curve X25519MLKEM768:X25519:prime256v1; location / { return 200 "hybrid\n"; } }
+  # 4) 하이브리드를 별도 묶음으로 우선(/), 고전 그룹 유지
+  server { listen 8444 ssl; ssl_ecdh_curve X25519MLKEM768/X25519:prime256v1; location / { return 200 "tuple\n"; } }
 }

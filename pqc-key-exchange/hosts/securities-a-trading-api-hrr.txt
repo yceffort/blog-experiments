@@ -2,6 +2,7 @@
             NamedGroup: X25519MLKEM768 (4588)
             NamedGroup: ecdh_x25519 (29)
     ServerHello, Length=84
+        gmt_unix_time=0xCF21AD74
             NamedGroup: secp256r1 (P-256) (23)
     ClientHello, Length=365
             NamedGroup: secp256r1 (P-256) (23)

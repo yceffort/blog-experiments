@@ -1,0 +1,6 @@
+(설정 없음, OpenSSL 기본 목록)   client=default       group=X25519MLKEM768  HelloRetryRequest=0
+(설정 없음, OpenSSL 기본 목록)   client=x25519-first  group=X25519MLKEM768  HelloRetryRequest=1
+X25519MLKEM768:X25519:prime256v1         client=default       group=X25519MLKEM768  HelloRetryRequest=0
+X25519MLKEM768:X25519:prime256v1         client=x25519-first  group=X25519          HelloRetryRequest=0
+X25519MLKEM768/X25519:prime256v1         client=default       group=X25519MLKEM768  HelloRetryRequest=0
+X25519MLKEM768/X25519:prime256v1         client=x25519-first  group=X25519MLKEM768  HelloRetryRequest=1
