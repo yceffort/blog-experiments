@@ -1,0 +1,13 @@
+{
+  "name": "composited-follower-animation-experiment",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "measure": "node measure.mjs",
+    "summarize": "node summarize.mjs > results/summary.md"
+  },
+  "devDependencies": {
+    "playwright": "1.64.1",
+    "pngjs": "7.0.0"
+  }
+}

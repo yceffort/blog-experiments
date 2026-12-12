@@ -1,0 +1,638 @@
+{
+ "chromium": "156.0.8078.4",
+ "runs": [
+  {
+   "rep": 0,
+   "leader": "main",
+   "follower": "main",
+   "trace": {
+    "recalcs": 341,
+    "recalcMs": 66.092,
+    "labelInvalidations": 335,
+    "barFailed": [
+     8208
+    ],
+    "labelFailed": [
+     16,
+     80
+    ]
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 55
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 34,
+    "maxDev": 1,
+    "maxDevAt": 42
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 1,
+    "maxDevAt": 13
+   }
+  },
+  {
+   "rep": 0,
+   "leader": "main",
+   "follower": "compositor",
+   "trace": {
+    "recalcs": 341,
+    "recalcMs": 63.212,
+    "labelInvalidations": 335,
+    "barFailed": [
+     8208
+    ],
+    "labelFailed": []
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 48
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 57,
+    "maxDev": 125,
+    "maxDevAt": 564
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": -34,
+    "maxDevAt": 231
+   }
+  },
+  {
+   "rep": 0,
+   "leader": "raf",
+   "follower": "main",
+   "trace": {
+    "recalcs": 339,
+    "recalcMs": 30.072,
+    "labelInvalidations": 333,
+    "barFailed": [],
+    "labelFailed": [
+     16,
+     80
+    ]
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 46
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 32,
+    "maxDev": 1,
+    "maxDevAt": 53
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 1,
+    "maxDevAt": 13
+   }
+  },
+  {
+   "rep": 0,
+   "leader": "raf",
+   "follower": "compositor",
+   "trace": {
+    "recalcs": 343,
+    "recalcMs": 33.02,
+    "labelInvalidations": 335,
+    "barFailed": [],
+    "labelFailed": []
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 42
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 125,
+    "maxDevAt": 557
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": -34,
+    "maxDevAt": 231
+   }
+  },
+  {
+   "rep": 0,
+   "leader": "compositor",
+   "follower": "main",
+   "trace": {
+    "recalcs": 341,
+    "recalcMs": 40.041,
+    "labelInvalidations": 335,
+    "barFailed": [],
+    "labelFailed": [
+     16,
+     80
+    ]
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 68
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": -124,
+    "maxDevAt": 559
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 36,
+    "maxDevAt": 228
+   }
+  },
+  {
+   "rep": 0,
+   "leader": "compositor",
+   "follower": "compositor",
+   "trace": {
+    "recalcs": 39,
+    "recalcMs": 5.574,
+    "labelInvalidations": 33,
+    "barFailed": [],
+    "labelFailed": []
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 47
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 69
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 2,
+    "maxDevAt": 153
+   }
+  },
+  {
+   "rep": 1,
+   "leader": "compositor",
+   "follower": "compositor",
+   "trace": {
+    "recalcs": 41,
+    "recalcMs": 5.43,
+    "labelInvalidations": 35,
+    "barFailed": [],
+    "labelFailed": []
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 42
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 41
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 2,
+    "maxDevAt": 153
+   }
+  },
+  {
+   "rep": 1,
+   "leader": "compositor",
+   "follower": "main",
+   "trace": {
+    "recalcs": 341,
+    "recalcMs": 36.944,
+    "labelInvalidations": 335,
+    "barFailed": [],
+    "labelFailed": [
+     16,
+     80
+    ]
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 43
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 57,
+    "maxDev": -124,
+    "maxDevAt": 558
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 36,
+    "maxDevAt": 228
+   }
+  },
+  {
+   "rep": 1,
+   "leader": "raf",
+   "follower": "compositor",
+   "trace": {
+    "recalcs": 344,
+    "recalcMs": 31.642,
+    "labelInvalidations": 336,
+    "barFailed": [],
+    "labelFailed": []
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 44
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 57,
+    "maxDev": 125,
+    "maxDevAt": 559
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": -34,
+    "maxDevAt": 232
+   }
+  },
+  {
+   "rep": 1,
+   "leader": "raf",
+   "follower": "main",
+   "trace": {
+    "recalcs": 339,
+    "recalcMs": 36.056,
+    "labelInvalidations": 333,
+    "barFailed": [],
+    "labelFailed": [
+     16,
+     80
+    ]
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 44
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 34,
+    "maxDev": 1,
+    "maxDevAt": 43
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 1,
+    "maxDevAt": 13
+   }
+  },
+  {
+   "rep": 1,
+   "leader": "main",
+   "follower": "compositor",
+   "trace": {
+    "recalcs": 340,
+    "recalcMs": 63.52,
+    "labelInvalidations": 334,
+    "barFailed": [
+     8208
+    ],
+    "labelFailed": []
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 43
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 125,
+    "maxDevAt": 560
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": -34,
+    "maxDevAt": 231
+   }
+  },
+  {
+   "rep": 1,
+   "leader": "main",
+   "follower": "main",
+   "trace": {
+    "recalcs": 341,
+    "recalcMs": 63.619,
+    "labelInvalidations": 335,
+    "barFailed": [
+     8208
+    ],
+    "labelFailed": [
+     16,
+     80
+    ]
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 47
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 34,
+    "maxDev": 1,
+    "maxDevAt": 42
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 1,
+    "maxDevAt": 14
+   }
+  },
+  {
+   "rep": 2,
+   "leader": "main",
+   "follower": "main",
+   "trace": {
+    "recalcs": 341,
+    "recalcMs": 64.097,
+    "labelInvalidations": 335,
+    "barFailed": [
+     8208
+    ],
+    "labelFailed": [
+     16,
+     80
+    ]
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 55,
+    "maxDev": 1,
+    "maxDevAt": 44
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 34,
+    "maxDev": 1,
+    "maxDevAt": 42
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 1,
+    "maxDevAt": 12
+   }
+  },
+  {
+   "rep": 2,
+   "leader": "main",
+   "follower": "compositor",
+   "trace": {
+    "recalcs": 341,
+    "recalcMs": 56.468,
+    "labelInvalidations": 335,
+    "barFailed": [
+     8208
+    ],
+    "labelFailed": []
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 43
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 125,
+    "maxDevAt": 561
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": -34,
+    "maxDevAt": 231
+   }
+  },
+  {
+   "rep": 2,
+   "leader": "raf",
+   "follower": "main",
+   "trace": {
+    "recalcs": 339,
+    "recalcMs": 34.005,
+    "labelInvalidations": 333,
+    "barFailed": [],
+    "labelFailed": [
+     16,
+     80
+    ]
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 43
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 33,
+    "maxDev": 1,
+    "maxDevAt": 43
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 1,
+    "maxDevAt": 12
+   }
+  },
+  {
+   "rep": 2,
+   "leader": "raf",
+   "follower": "compositor",
+   "trace": {
+    "recalcs": 343,
+    "recalcMs": 32.052,
+    "labelInvalidations": 335,
+    "barFailed": [],
+    "labelFailed": []
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 46
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 57,
+    "maxDev": 125,
+    "maxDevAt": 561
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": -34,
+    "maxDevAt": 231
+   }
+  },
+  {
+   "rep": 2,
+   "leader": "compositor",
+   "follower": "main",
+   "trace": {
+    "recalcs": 342,
+    "recalcMs": 31.753,
+    "labelInvalidations": 336,
+    "barFailed": [],
+    "labelFailed": [
+     16,
+     80
+    ]
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 46
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 57,
+    "maxDev": -124,
+    "maxDevAt": 560
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 34,
+    "maxDevAt": 229
+   }
+  },
+  {
+   "rep": 2,
+   "leader": "compositor",
+   "follower": "compositor",
+   "trace": {
+    "recalcs": 42,
+    "recalcMs": 5.271,
+    "labelInvalidations": 36,
+    "barFailed": [],
+    "labelFailed": []
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 44
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 44
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 2,
+    "maxDevAt": 153
+   }
+  }
+ ]
+}

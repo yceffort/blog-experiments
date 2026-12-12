@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>composited follower animation</title>
+<style>
+  @property --dw { syntax: '<number>'; inherits: false; initial-value: 0; }
+  body { margin: 0; background: #fff; }
+  #row { display: flex; align-items: center; height: 48px; padding: 20px; }
+  #bar { --w: 120; width: 120px; height: 40px; background: #000; transform-origin: left center; }
+  #bar.prop { transform: scaleX(calc(1 + var(--dw) / var(--w))); }
+  #label { width: 16px; height: 48px; margin-left: 12px; background: rgb(255, 0, 0); }
+</style>
+</head>
+<body>
+<div id="row"><div id="bar"></div><div id="label"></div></div>
+<script src="easing.js"></script>
+<script>
+const q = new URLSearchParams(location.search);
+const LEADER = q.get('leader') ?? 'compositor'; // main | raf | compositor
+const FOLLOWER = q.get('follower') ?? 'compositor'; // main | compositor
+const DURATION = 900;
+const EASING = 'cubic-bezier(0.2, 0, 0, 1)';
+const timing = { duration: DURATION, easing: EASING };
+const ease = cubicBezier(0.2, 0, 0, 1);
+
+const bar = document.getElementById('bar');
+const label = document.getElementById('label');
+if (LEADER === 'main') bar.classList.add('prop');
+
+let width = 120;
+let leaderAnim;
+const tweens = [];
+
+// 앞서가는 요소: 막대의 레이아웃 폭은 바로 바뀌고, 보이는 폭은 바뀐 폭만큼 줄인 자리에서 출발한다
+const leader = {
+  // 등록된 커스텀 프로퍼티를 accumulate 로 겹친다. 둘 다 합성 대상이 아니다
+  main(prev, next) {
+    bar.style.setProperty('--w', String(next));
+    bar.animate({ '--dw': [String(prev - next), '0'] }, { ...timing, composite: 'accumulate' });
+  },
+  // JavaScript 가 매 프레임 남은 기여를 더해 transform 을 쓴다
+  // 시작 시각은 첫 프레임의 타임라인 시각으로 잡아 Web Animations 와 맞춘다
+  raf(prev, next) {
+    tweens.push({ from: prev - next, start: undefined });
+    if (tweens.length === 1) requestAnimationFrame(tick);
+  },
+  // transform 하나를 replace 로 재생한다. 진행 중이면 지금 보이는 폭에서 다시 출발한다
+  compositor(prev, next) {
+    const scale = leaderAnim?.playState === 'running'
+      ? new DOMMatrixReadOnly(getComputedStyle(bar).transform).a
+      : 1;
+    leaderAnim?.cancel();
+    leaderAnim = bar.animate([{ transform: `scaleX(${(prev * scale) / next})` }, { transform: 'none' }], timing);
+  },
+};
+
+function tick() {
+  const now = document.timeline.currentTime;
+  let dw = 0;
+  for (let i = tweens.length - 1; i >= 0; i--) {
+    tweens[i].start ??= now;
+    const p = Math.min(1, (now - tweens[i].start) / DURATION);
+    if (p >= 1) tweens.splice(i, 1);
+    else dw += tweens[i].from * (1 - ease(p));
+  }
+  bar.style.transform = dw ? `scaleX(${1 + dw / width})` : '';
+  if (tweens.length) requestAnimationFrame(tick);
+}
+
+// 따라가는 요소: 막대의 폭 변화만 보고 옆 라벨을 FLIP 으로 따라가게 한다
+let prevWidth;
+let followerAnim;
+new ResizeObserver(([entry]) => {
+  const w = entry.borderBoxSize[0].inlineSize;
+  if (prevWidth === undefined) { prevWidth = w; return; }
+  const d = prevWidth - w;
+  prevWidth = w;
+  if (!d) return;
+  if (FOLLOWER === 'main') {
+    label.animate([{ transform: `translateX(${d}px)` }, { transform: 'none' }], { ...timing, composite: 'accumulate' });
+    return;
+  }
+  const offset = followerAnim?.playState === 'running'
+    ? new DOMMatrixReadOnly(getComputedStyle(label).transform).m41
+    : 0;
+  followerAnim?.cancel();
+  followerAnim = label.animate([{ transform: `translateX(${offset + d}px)` }, { transform: 'none' }], timing);
+}).observe(bar);
+
+window.__set = (next) => {
+  const prev = width;
+  width = next;
+  bar.style.width = `${next}px`;
+  leader[LEADER](prev, next);
+};
+window.__busy = (ms) => { const end = performance.now() + ms; while (performance.now() < end) {} };
+window.__ready = true;
+</script>
+</body>
+</html>
