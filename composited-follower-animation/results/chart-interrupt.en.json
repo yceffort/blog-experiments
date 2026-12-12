@@ -2,7 +2,7 @@
  "version": 1,
  "locale": "en",
  "title": "Change in the gap when the width changes again midway",
- "description": "The width changed from 120px to 360px, then to 600px at 150ms of animation time. Animations ran 10x slower through CDP and time is converted back to animation time. The model line is the computed difference between summing the remaining contributions and restarting from the current position with the same easing. Headless Chromium 156.0.8078.4.",
+ "description": "The width changed from 120px to 360px, then to 600px at 150ms of animation time. Animations ran 10x slower through CDP and time is converted back to animation time. The model line is the computed difference between summing the remaining contributions and restarting from the current position with the same easing. The compositor bar with the main-thread label is the same offset in the opposite direction, and the JS rAF bar matched the main-thread bar, so both are omitted. Headless Chromium 156.0.8078.4.",
  "views": [
   {
    "id": "default",

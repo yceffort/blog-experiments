@@ -66,8 +66,8 @@ for (const locale of ['ko', 'en']) {
     version: 1, locale,
     title: ko ? '이동 도중 폭을 다시 바꿨을 때 막대와 라벨 사이 간격의 변화' : 'Change in the gap when the width changes again midway',
     description: ko
-      ? `폭을 120px에서 360px로 바꾸고 애니메이션 시간 150ms에 600px로 다시 바꿨다. CDP로 애니메이션을 10배 느리게 재고 애니메이션 시간으로 환산했다. 계산 선은 남은 기여를 더하는 방식과 지금 위치에서 다시 출발하는 방식의 차이를 같은 easing으로 계산한 값이다. Chromium ${raw.chromium} headless.`
-      : `The width changed from 120px to 360px, then to 600px at 150ms of animation time. Animations ran 10x slower through CDP and time is converted back to animation time. The model line is the computed difference between summing the remaining contributions and restarting from the current position with the same easing. Headless Chromium ${raw.chromium}.`,
+      ? `폭을 120px에서 360px로 바꾸고 애니메이션 시간 150ms에 600px로 다시 바꿨다. CDP로 애니메이션을 10배 느리게 재고 애니메이션 시간으로 환산했다. 계산 선은 남은 기여를 더하는 방식과 지금 위치에서 다시 출발하는 방식의 차이를 같은 easing으로 계산한 값이다. 막대 컴포지터, 라벨 메인 스레드 조합은 방향만 반대라서, JS rAF 막대는 메인 스레드 막대와 같은 결과라서 뺐다. Chromium ${raw.chromium} headless.`
+      : `The width changed from 120px to 360px, then to 600px at 150ms of animation time. Animations ran 10x slower through CDP and time is converted back to animation time. The model line is the computed difference between summing the remaining contributions and restarting from the current position with the same easing. The compositor bar with the main-thread label is the same offset in the opposite direction, and the JS rAF bar matched the main-thread bar, so both are omitted. Headless Chromium ${raw.chromium}.`,
     views: [{
       id: 'default', label: ko ? '간격 변화' : 'Gap change', kind: 'line',
       xLabel: ko ? '처음 폭을 바꾼 뒤 애니메이션 시간 (ms)' : 'Animation time after the first change (ms)',
