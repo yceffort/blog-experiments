@@ -9,7 +9,8 @@
   #row { display: flex; align-items: center; height: 48px; padding: 20px; }
   #bar { --w: 120; width: 120px; height: 40px; background: #000; transform-origin: left center; }
   #bar.prop { transform: scaleX(calc(1 + var(--dw) / var(--w))); }
-  #label { width: 16px; height: 48px; margin-left: 12px; background: rgb(255, 0, 0); }
+  /* 라벨은 위쪽 16px만 차지해서, 겹쳐도 막대의 아래쪽 줄은 가려지지 않는다 */
+  #label { align-self: flex-start; width: 16px; height: 16px; margin-left: 12px; background: rgb(255, 0, 0); }
 </style>
 </head>
 <body>

@@ -13,13 +13,19 @@ mkdirSync('results/frames', { recursive: true });
 mkdirSync('work', { recursive: true });
 
 // 막대(검정)의 오른쪽 끝과 라벨(빨강)의 왼쪽 끝 사이 픽셀 수
+// 라벨은 y 20~36, 막대는 y 24~64 에 있다. 막대 끝은 라벨이 없는 아래쪽 줄에서 찾아야
+// 라벨이 막대 끝을 덮어도 읽을 수 있다
 function gapOf(buf) {
   const { width, data } = PNG.sync.read(buf);
+  const rgb = (x, y) => { const i = (y * width + x) * 4; return [data[i], data[i + 1], data[i + 2]]; };
   let barRight = -1, labelLeft = Infinity;
-  for (let y = 30; y < 70; y++) for (let x = 0; x < width; x++) {
-    const i = (y * width + x) * 4, r = data[i], g = data[i + 1], b = data[i + 2];
+  for (let y = 22; y < 34; y++) for (let x = 0; x < width; x++) {
+    const [r, g, b] = rgb(x, y);
     if (r > 200 && g < 80 && b < 80) labelLeft = Math.min(labelLeft, x);
-    else if (r < 100 && g < 100 && b < 100) barRight = Math.max(barRight, x);
+  }
+  for (let y = 44; y < 62; y++) for (let x = 0; x < width; x++) {
+    const [r, g, b] = rgb(x, y);
+    if (r < 100 && g < 100 && b < 100) barRight = Math.max(barRight, x);
   }
   return labelLeft - barRight;
 }

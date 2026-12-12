@@ -7,7 +7,7 @@
    "follower": "main",
    "trace": {
     "recalcs": 341,
-    "recalcMs": 66.092,
+    "recalcMs": 33.647,
     "labelInvalidations": 335,
     "barFailed": [
      8208
@@ -22,21 +22,21 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 55
+    "maxDevAt": 49
    },
    "jank": {
     "rest": 13,
     "end": 13,
-    "frames": 34,
+    "frames": 33,
     "maxDev": 1,
-    "maxDevAt": 42
+    "maxDevAt": 41
    },
    "interrupt": {
     "rest": 13,
     "end": 13,
     "frames": 633,
     "maxDev": 1,
-    "maxDevAt": 13
+    "maxDevAt": 12
    }
   },
   {
@@ -44,9 +44,9 @@
    "leader": "main",
    "follower": "compositor",
    "trace": {
-    "recalcs": 341,
-    "recalcMs": 63.212,
-    "labelInvalidations": 335,
+    "recalcs": 340,
+    "recalcMs": 27.244,
+    "labelInvalidations": 334,
     "barFailed": [
      8208
     ],
@@ -57,14 +57,14 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 48
+    "maxDevAt": 42
    },
    "jank": {
     "rest": 13,
     "end": 13,
     "frames": 57,
     "maxDev": 125,
-    "maxDevAt": 564
+    "maxDevAt": 539
    },
    "interrupt": {
     "rest": 13,
@@ -79,9 +79,9 @@
    "leader": "raf",
    "follower": "main",
    "trace": {
-    "recalcs": 339,
-    "recalcMs": 30.072,
-    "labelInvalidations": 333,
+    "recalcs": 340,
+    "recalcMs": 17.7,
+    "labelInvalidations": 334,
     "barFailed": [],
     "labelFailed": [
      16,
@@ -93,14 +93,14 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 46
+    "maxDevAt": 43
    },
    "jank": {
     "rest": 13,
     "end": 13,
-    "frames": 32,
+    "frames": 34,
     "maxDev": 1,
-    "maxDevAt": 53
+    "maxDevAt": 41
    },
    "interrupt": {
     "rest": 13,
@@ -116,8 +116,8 @@
    "follower": "compositor",
    "trace": {
     "recalcs": 343,
-    "recalcMs": 33.02,
-    "labelInvalidations": 335,
+    "recalcMs": 16.045,
+    "labelInvalidations": 336,
     "barFailed": [],
     "labelFailed": []
    },
@@ -126,14 +126,14 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 42
+    "maxDevAt": 41
    },
    "jank": {
     "rest": 13,
     "end": 13,
-    "frames": 56,
+    "frames": 57,
     "maxDev": 125,
-    "maxDevAt": 557
+    "maxDevAt": 542
    },
    "interrupt": {
     "rest": 13,
@@ -149,7 +149,7 @@
    "follower": "main",
    "trace": {
     "recalcs": 341,
-    "recalcMs": 40.041,
+    "recalcMs": 18.006,
     "labelInvalidations": 335,
     "barFailed": [],
     "labelFailed": [
@@ -160,16 +160,16 @@
    "steady": {
     "rest": 13,
     "end": 13,
-    "frames": 56,
+    "frames": 55,
     "maxDev": 1,
-    "maxDevAt": 68
+    "maxDevAt": 42
    },
    "jank": {
     "rest": 13,
     "end": 13,
-    "frames": 56,
+    "frames": 57,
     "maxDev": -124,
-    "maxDevAt": 559
+    "maxDevAt": 540
    },
    "interrupt": {
     "rest": 13,
@@ -184,32 +184,32 @@
    "leader": "compositor",
    "follower": "compositor",
    "trace": {
-    "recalcs": 39,
-    "recalcMs": 5.574,
-    "labelInvalidations": 33,
+    "recalcs": 41,
+    "recalcMs": 3.845,
+    "labelInvalidations": 35,
     "barFailed": [],
     "labelFailed": []
    },
    "steady": {
     "rest": 13,
     "end": 13,
-    "frames": 56,
+    "frames": 55,
     "maxDev": 1,
-    "maxDevAt": 47
+    "maxDevAt": 39
    },
    "jank": {
     "rest": 13,
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 69
+    "maxDevAt": 38
    },
    "interrupt": {
     "rest": 13,
     "end": 13,
     "frames": 633,
     "maxDev": 2,
-    "maxDevAt": 153
+    "maxDevAt": 152
    }
   },
   {
@@ -218,7 +218,7 @@
    "follower": "compositor",
    "trace": {
     "recalcs": 41,
-    "recalcMs": 5.43,
+    "recalcMs": 3.821,
     "labelInvalidations": 35,
     "barFailed": [],
     "labelFailed": []
@@ -233,16 +233,16 @@
    "jank": {
     "rest": 13,
     "end": 13,
-    "frames": 56,
+    "frames": 55,
     "maxDev": 1,
-    "maxDevAt": 41
+    "maxDevAt": 40
    },
    "interrupt": {
     "rest": 13,
     "end": 13,
     "frames": 633,
     "maxDev": 2,
-    "maxDevAt": 153
+    "maxDevAt": 152
    }
   },
   {
@@ -250,9 +250,9 @@
    "leader": "compositor",
    "follower": "main",
    "trace": {
-    "recalcs": 341,
-    "recalcMs": 36.944,
-    "labelInvalidations": 335,
+    "recalcs": 342,
+    "recalcMs": 19.108,
+    "labelInvalidations": 336,
     "barFailed": [],
     "labelFailed": [
      16,
@@ -264,14 +264,14 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 43
+    "maxDevAt": 41
    },
    "jank": {
     "rest": 13,
     "end": 13,
     "frames": 57,
     "maxDev": -124,
-    "maxDevAt": 558
+    "maxDevAt": 542
    },
    "interrupt": {
     "rest": 13,
@@ -286,8 +286,8 @@
    "leader": "raf",
    "follower": "compositor",
    "trace": {
-    "recalcs": 344,
-    "recalcMs": 31.642,
+    "recalcs": 343,
+    "recalcMs": 18.048,
     "labelInvalidations": 336,
     "barFailed": [],
     "labelFailed": []
@@ -295,23 +295,23 @@
    "steady": {
     "rest": 13,
     "end": 13,
-    "frames": 56,
+    "frames": 55,
     "maxDev": 1,
-    "maxDevAt": 44
+    "maxDevAt": 41
    },
    "jank": {
     "rest": 13,
     "end": 13,
     "frames": 57,
     "maxDev": 125,
-    "maxDevAt": 559
+    "maxDevAt": 541
    },
    "interrupt": {
     "rest": 13,
     "end": 13,
     "frames": 633,
     "maxDev": -34,
-    "maxDevAt": 232
+    "maxDevAt": 231
    }
   },
   {
@@ -319,9 +319,9 @@
    "leader": "raf",
    "follower": "main",
    "trace": {
-    "recalcs": 339,
-    "recalcMs": 36.056,
-    "labelInvalidations": 333,
+    "recalcs": 341,
+    "recalcMs": 18.897,
+    "labelInvalidations": 335,
     "barFailed": [],
     "labelFailed": [
      16,
@@ -333,21 +333,21 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 44
+    "maxDevAt": 41
    },
    "jank": {
     "rest": 13,
     "end": 13,
     "frames": 34,
     "maxDev": 1,
-    "maxDevAt": 43
+    "maxDevAt": 40
    },
    "interrupt": {
     "rest": 13,
     "end": 13,
     "frames": 633,
     "maxDev": 1,
-    "maxDevAt": 13
+    "maxDevAt": 12
    }
   },
   {
@@ -355,9 +355,9 @@
    "leader": "main",
    "follower": "compositor",
    "trace": {
-    "recalcs": 340,
-    "recalcMs": 63.52,
-    "labelInvalidations": 334,
+    "recalcs": 341,
+    "recalcMs": 31.67,
+    "labelInvalidations": 335,
     "barFailed": [
      8208
     ],
@@ -368,14 +368,14 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 43
+    "maxDevAt": 42
    },
    "jank": {
     "rest": 13,
     "end": 13,
-    "frames": 56,
+    "frames": 57,
     "maxDev": 125,
-    "maxDevAt": 560
+    "maxDevAt": 542
    },
    "interrupt": {
     "rest": 13,
@@ -390,9 +390,9 @@
    "leader": "main",
    "follower": "main",
    "trace": {
-    "recalcs": 341,
-    "recalcMs": 63.619,
-    "labelInvalidations": 335,
+    "recalcs": 342,
+    "recalcMs": 33.819,
+    "labelInvalidations": 336,
     "barFailed": [
      8208
     ],
@@ -406,21 +406,21 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 47
+    "maxDevAt": 41
    },
    "jank": {
     "rest": 13,
     "end": 13,
     "frames": 34,
     "maxDev": 1,
-    "maxDevAt": 42
+    "maxDevAt": 41
    },
    "interrupt": {
     "rest": 13,
     "end": 13,
     "frames": 633,
     "maxDev": 1,
-    "maxDevAt": 14
+    "maxDevAt": 12
    }
   },
   {
@@ -428,12 +428,83 @@
    "leader": "main",
    "follower": "main",
    "trace": {
+    "recalcs": 340,
+    "recalcMs": 33.685,
+    "labelInvalidations": 334,
+    "barFailed": [
+     8208
+    ],
+    "labelFailed": [
+     16,
+     80
+    ]
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 42
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 34,
+    "maxDev": 1,
+    "maxDevAt": 40
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": 1,
+    "maxDevAt": 12
+   }
+  },
+  {
+   "rep": 2,
+   "leader": "main",
+   "follower": "compositor",
+   "trace": {
     "recalcs": 341,
-    "recalcMs": 64.097,
+    "recalcMs": 31.761,
     "labelInvalidations": 335,
     "barFailed": [
      8208
     ],
+    "labelFailed": []
+   },
+   "steady": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 1,
+    "maxDevAt": 42
+   },
+   "jank": {
+    "rest": 13,
+    "end": 13,
+    "frames": 56,
+    "maxDev": 125,
+    "maxDevAt": 542
+   },
+   "interrupt": {
+    "rest": 13,
+    "end": 13,
+    "frames": 633,
+    "maxDev": -34,
+    "maxDevAt": 231
+   }
+  },
+  {
+   "rep": 2,
+   "leader": "raf",
+   "follower": "main",
+   "trace": {
+    "recalcs": 342,
+    "recalcMs": 18.387,
+    "labelInvalidations": 336,
+    "barFailed": [],
     "labelFailed": [
      16,
      80
@@ -444,14 +515,14 @@
     "end": 13,
     "frames": 55,
     "maxDev": 1,
-    "maxDevAt": 44
+    "maxDevAt": 40
    },
    "jank": {
     "rest": 13,
     "end": 13,
-    "frames": 34,
+    "frames": 33,
     "maxDev": 1,
-    "maxDevAt": 42
+    "maxDevAt": 39
    },
    "interrupt": {
     "rest": 13,
@@ -463,15 +534,13 @@
   },
   {
    "rep": 2,
-   "leader": "main",
+   "leader": "raf",
    "follower": "compositor",
    "trace": {
     "recalcs": 341,
-    "recalcMs": 56.468,
-    "labelInvalidations": 335,
-    "barFailed": [
-     8208
-    ],
+    "recalcMs": 17.206,
+    "labelInvalidations": 334,
+    "barFailed": [],
     "labelFailed": []
    },
    "steady": {
@@ -479,14 +548,14 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 43
+    "maxDevAt": 42
    },
    "jank": {
     "rest": 13,
     "end": 13,
-    "frames": 56,
+    "frames": 57,
     "maxDev": 125,
-    "maxDevAt": 561
+    "maxDevAt": 555
    },
    "interrupt": {
     "rest": 13,
@@ -498,11 +567,11 @@
   },
   {
    "rep": 2,
-   "leader": "raf",
+   "leader": "compositor",
    "follower": "main",
    "trace": {
     "recalcs": 339,
-    "recalcMs": 34.005,
+    "recalcMs": 19.29,
     "labelInvalidations": 333,
     "barFailed": [],
     "labelFailed": [
@@ -515,90 +584,21 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 43
-   },
-   "jank": {
-    "rest": 13,
-    "end": 13,
-    "frames": 33,
-    "maxDev": 1,
-    "maxDevAt": 43
-   },
-   "interrupt": {
-    "rest": 13,
-    "end": 13,
-    "frames": 633,
-    "maxDev": 1,
-    "maxDevAt": 12
-   }
-  },
-  {
-   "rep": 2,
-   "leader": "raf",
-   "follower": "compositor",
-   "trace": {
-    "recalcs": 343,
-    "recalcMs": 32.052,
-    "labelInvalidations": 335,
-    "barFailed": [],
-    "labelFailed": []
-   },
-   "steady": {
-    "rest": 13,
-    "end": 13,
-    "frames": 56,
-    "maxDev": 1,
-    "maxDevAt": 46
-   },
-   "jank": {
-    "rest": 13,
-    "end": 13,
-    "frames": 57,
-    "maxDev": 125,
-    "maxDevAt": 561
-   },
-   "interrupt": {
-    "rest": 13,
-    "end": 13,
-    "frames": 633,
-    "maxDev": -34,
-    "maxDevAt": 231
-   }
-  },
-  {
-   "rep": 2,
-   "leader": "compositor",
-   "follower": "main",
-   "trace": {
-    "recalcs": 342,
-    "recalcMs": 31.753,
-    "labelInvalidations": 336,
-    "barFailed": [],
-    "labelFailed": [
-     16,
-     80
-    ]
-   },
-   "steady": {
-    "rest": 13,
-    "end": 13,
-    "frames": 56,
-    "maxDev": 1,
-    "maxDevAt": 46
+    "maxDevAt": 40
    },
    "jank": {
     "rest": 13,
     "end": 13,
     "frames": 57,
     "maxDev": -124,
-    "maxDevAt": 560
+    "maxDevAt": 559
    },
    "interrupt": {
     "rest": 13,
     "end": 13,
     "frames": 633,
-    "maxDev": 34,
-    "maxDevAt": 229
+    "maxDev": 36,
+    "maxDevAt": 227
    }
   },
   {
@@ -606,9 +606,9 @@
    "leader": "compositor",
    "follower": "compositor",
    "trace": {
-    "recalcs": 42,
-    "recalcMs": 5.271,
-    "labelInvalidations": 36,
+    "recalcs": 39,
+    "recalcMs": 4.003,
+    "labelInvalidations": 33,
     "barFailed": [],
     "labelFailed": []
    },
@@ -617,21 +617,21 @@
     "end": 13,
     "frames": 56,
     "maxDev": 1,
-    "maxDevAt": 44
+    "maxDevAt": 39
    },
    "jank": {
     "rest": 13,
     "end": 13,
-    "frames": 56,
+    "frames": 55,
     "maxDev": 1,
-    "maxDevAt": 44
+    "maxDevAt": 38
    },
    "interrupt": {
     "rest": 13,
     "end": 13,
     "frames": 633,
     "maxDev": 2,
-    "maxDevAt": 153
+    "maxDevAt": 152
    }
   }
  ]
