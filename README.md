@@ -14,5 +14,6 @@
 | [`sticky-z-index-layerize`](sticky-z-index-layerize) | z-index: 1이 Chrome의 레이어 합치기를 느리게 만드는 조건(준비 중)                                                                             |
 | [`tab-indicator-main-thread`](tab-indicator-main-thread) | 탭 인디케이터를 left로 움직이면 목록을 렌더링하는 0.3초 동안 멈춘다(준비 중) |
 | [`pqc-key-exchange`](pqc-key-exchange) | [양자 내성 암호, 웹 개발자가 대응해야 하는 것](https://yceffort.kr/2026/12/post-quantum-key-exchange-web-service) |
+| [`composited-follower-animation`](composited-follower-animation) | 컴포지터로 옮긴 애니메이션이 메인 스레드를 덜어 주지 못하는 조건(준비 중) |
 
 `javascript-size`와 `library-side-effects`는 2026-10-06 [블로그 저장소](https://github.com/yceffort/blog) 커밋 `9113c2e2`의 `experiments/`에서 옮겼다. 그 전 이력은 블로그 저장소에 남아 있다.
